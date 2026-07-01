@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "32870229551",
+    "project_id": "campusbuzz-90eb0",
+    "storage_bucket": "campusbuzz-90eb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32870229551:android:d616c878b30377a19548da",
+        "android_client_info": {
+          "package_name": "com.example.cambuzz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWOf_fzcdbun4NkP-E-4Mm8T39cnqcd88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32870229551:android:dab7b8d26036108c9548da",
+        "android_client_info": {
+          "package_name": "com.example.campbuzz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWOf_fzcdbun4NkP-E-4Mm8T39cnqcd88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
